@@ -1,6 +1,6 @@
 {
-  "name": "Currency conversion",
-  "short_name": "Currency",
+  "name": "Convercy",
+  "short_name": "Convercy",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -9,12 +9,12 @@
   "theme_color": "#000000",
   "icons": [
     {
-      "src": "icon-180.png",
+      "src": "icon-180.png?v=8347e9",
       "sizes": "180x180",
       "type": "image/png"
     },
     {
-      "src": "icon-512.png",
+      "src": "icon-512.png?v=8347e9",
       "sizes": "512x512",
       "type": "image/png"
     }
